@@ -1,4 +1,4 @@
-                                                **Health Meter PRIVACY POLICY**
+                                     **Health Meter PRIVACY POLICY**
 
 
 This privacy policy governs your use of the software application “Health Meter” for mobile devices that was created by Code Life IT Solutions. The Application is used to monitor your Health and fitness by calculating different health related things like BMI,Heart BPM,BEE,IBW and you also can make diet plans for your daily life. 
